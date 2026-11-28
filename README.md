@@ -1,4 +1,4 @@
-# blogger-hosted
+# blogger-hosting
 Minimal static page hosted on Blogger.
 
 ## Features
@@ -6,7 +6,7 @@ Minimal static page hosted on Blogger.
 - Centered layout with automatic light/dark theme (`light-dark()`).
 
 ## Usage
-1. Go to **Blogger Dashboard** -> **Theme** -> **Edit HTML** (classic theme).
+1. Go to **Blogger Dashboard** -> **Post** -> **Edit** -> **HTML**.
 2. Paste the contents of `index.html`.
 3. Upload and enjoy.
 
